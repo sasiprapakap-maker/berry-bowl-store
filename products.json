@@ -1,0 +1,22 @@
+[
+  {
+    "sku": "YOG-STB-180",
+    "name": "โยเกิร์ตสตรอว์เบอร์รี",
+    "flavor": "Strawberry",
+    "size": "180 กรัม",
+    "price": 39,
+    "stock": 10,
+    "image": "assets/strawberry-yogurt.svg",
+    "description": "โยเกิร์ตเนื้อเนียน รสสตรอว์เบอร์รี หอมหวานอมเปรี้ยว"
+  },
+  {
+    "sku": "YOG-BLB-180",
+    "name": "โยเกิร์ตบลูเบอร์รี",
+    "flavor": "Blueberry",
+    "size": "180 กรัม",
+    "price": 39,
+    "stock": 20,
+    "image": "assets/blueberry-yogurt.svg",
+    "description": "โยเกิร์ตเนื้อเนียน รสบลูเบอร์รี หอมผลไม้ รสละมุน"
+  }
+]

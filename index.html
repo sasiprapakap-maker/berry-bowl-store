@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berry Bowl | โยเกิร์ตผลไม้</title>
+<meta name="description" content="โยเกิร์ตผลไม้ Berry Bowl สดชื่น อร่อยทุกถ้วย">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">♡</span> Berry Bowl</a><nav><a href="#products">สินค้า</a><a href="#about">เกี่ยวกับเรา</a><a href="#order">สั่งซื้อ</a></nav><a class="cart-pill" href="#order">ตะกร้า <span id="cart-count">0</span></a></header>
+<main>
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow">FRESH • FRUITY • HAPPY</p><h1>เติมความสดใส<br>ในทุกถ้วยของคุณ</h1><p>โยเกิร์ตผลไม้เนื้อเนียน รสชาติละมุน เลือกความอร่อยที่ใช่ได้เลย</p><a class="primary-btn" href="#products">เลือกซื้อสินค้า <span>→</span></a><div class="hero-note">ทำสดใหม่ · แพ็กอย่างใส่ใจ</div></div>
+ <div class="hero-art"><div class="sun"></div><img src="assets/strawberry-yogurt.svg" alt="โยเกิร์ตสตรอว์เบอร์รี"><img class="blue" src="assets/blueberry-yogurt.svg" alt="โยเกิร์ตบลูเบอร์รี"></div>
+</section>
+<section class="section" id="products"><div class="section-heading"><div><p class="eyebrow">OUR MENU</p><h2>เลือกความอร่อยของคุณ</h2></div><p>มี 2 รสชาติให้เลือก</p></div><div id="product-grid" class="product-grid"></div></section>
+<section class="about" id="about"><div class="about-icon">✿</div><div><p class="eyebrow">A LITTLE HAPPINESS</p><h2>ความสุขง่าย ๆ ในหนึ่งถ้วย</h2><p>Berry Bowl ตั้งใจคัดสรรเมนูโยเกิร์ตผลไม้ ให้คุณเลือกอร่อยได้ในวันที่ต้องการเติมพลังและความสดชื่น</p></div></section>
+<section class="order-section" id="order"><div class="section-heading"><div><p class="eyebrow">YOUR ORDER</p><h2>ตะกร้าสินค้า</h2></div><p>ตรวจสอบรายการก่อนยืนยัน</p></div><div class="order-layout"><div class="cart-panel"><div id="cart-items"><p class="empty">ยังไม่มีสินค้าในตะกร้า เลือกสินค้าด้านบนได้เลย ♡</p></div><div class="total-row"><span>ยอดรวม</span><strong id="total">฿0</strong></div></div><form id="checkout-form" class="checkout">
+<label>ชื่อผู้สั่งซื้อ<input required name="customer" placeholder="ชื่อ-นามสกุล"></label>
+<label>เบอร์โทรศัพท์<input required name="phone" inputmode="tel" placeholder="08X-XXX-XXXX"></label>
+<label>ที่อยู่ / จุดรับสินค้า<textarea required name="address" rows="3" placeholder="กรอกที่อยู่หรือจุดนัดรับ"></textarea></label>
+<button class="primary-btn full" type="submit">ยืนยันคำสั่งซื้อ</button><p class="small">* เว็บไซต์ตัวอย่างสำหรับงานเรียน การยืนยันจะบันทึกคำสั่งซื้อไว้ในอุปกรณ์นี้ ยังไม่มีการชำระเงินจริง</p>
+</form></div><div id="confirmation" class="confirmation" hidden></div></section>
+</main>
+<footer><span>Berry Bowl © 2026</span><span>Fresh mood, one cup at a time.</span></footer>
+<script src="script.js"></script>
+</body></html>

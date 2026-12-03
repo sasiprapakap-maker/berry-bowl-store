@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520">
+<defs><linearGradient id="cup" x2="0" y2="1"><stop stop-color="#fff" offset="0"/><stop stop-color="#ffe9ed" offset="1"/></linearGradient><linearGradient id="y" x2="0" y2="1"><stop stop-color="#fff9f5"/><stop offset="1" stop-color="#ffd9df"/></linearGradient></defs>
+<circle cx="260" cy="260" r="235" fill="#fff0f2"/><ellipse cx="260" cy="414" rx="140" ry="24" fill="#e8b8c0" opacity=".35"/>
+<path d="M140 150h240l-25 250q-95 36-190 0z" fill="url(#cup)" stroke="#e8a8b4" stroke-width="8"/><ellipse cx="260" cy="151" rx="120" ry="27" fill="#fff" stroke="#e8a8b4" stroke-width="8"/>
+<path d="M148 205q112 35 224 0l-7 65q-105 34-210 0z" fill="#f6b6c2" opacity=".7"/>
+<path d="M205 105q-20-50 18-64 40-12 37 37 32-47 66-18 25 34-22 61" fill="#4d8d50"/>
+<g fill="#e94d68"><path d="M210 98c-45-5-65 34-47 67 17 32 59 44 80 5 17-32 5-67-33-72z"/><path d="M302 108c-35-7-57 23-42 52 14 27 50 35 68 3 15-26 6-50-26-55z"/></g>
+<g fill="#ffe6a8"><circle cx="203" cy="127" r="4"/><circle cx="230" cy="145" r="4"/><circle cx="190" cy="151" r="4"/><circle cx="303" cy="127" r="4"/><circle cx="327" cy="143" r="4"/></g>
+<text x="260" y="330" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold" fill="#b83e5b">STRAWBERRY</text><text x="260" y="360" text-anchor="middle" font-family="Arial" font-size="17" fill="#9b6570">GREEK YOGURT</text>
+</svg>
